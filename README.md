@@ -2,8 +2,6 @@
 
 **[Đọc báo cáo (PDF)](./Bao_cao_SPI_MAX7219.pdf) · [▶ Xem video demo trực tiếp](https://dattran253.github.io/SPI_MAX7219_RTC/Demo_SPI_MAX7219_RTC.mp4) · [Tải video MP4](https://raw.githubusercontent.com/dattran253/SPI_MAX7219_RTC/main/Demo_SPI_MAX7219_RTC.mp4)**
 
-Video dài 1 phút 21 giây và đã được tắt tiếng.
-
 Đề tài xây dựng đồng hồ thời gian thực trên kit FPGA Arty A7-35T. Màn hình LED ma trận 8×8 hiển thị lần lượt từng phần của chuỗi `HH:MM:SS` bằng cách cuộn ngang từng cột. Người dùng có thể chỉnh giờ trực tiếp bằng các nút trên kit.
 
 ## Nguyên lý hoạt động
